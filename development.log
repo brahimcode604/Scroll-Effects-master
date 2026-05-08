@@ -1,2 +1,3 @@
 [2026-05-08T22:30:12] refactor: improve code readability and structure
 [2026-05-08T23:03:48] fix: resolve jitter issue on Safari browser
+[2026-05-08T23:37:24] feat: add support for touch devices
