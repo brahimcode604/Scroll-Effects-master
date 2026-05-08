@@ -2,3 +2,4 @@
 [2026-05-08T23:03:48] fix: resolve jitter issue on Safari browser
 [2026-05-08T23:37:24] feat: add support for touch devices
 [2026-05-09T00:11:00] style: refine spacing, padding, and typography
+[2026-05-09T00:44:36] fix: resolve memory leak in scroll event listener
