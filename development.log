@@ -23,3 +23,4 @@
 [2026-05-09T10:49:24] style: lint codebase and fix formatting
 [2026-05-09T11:23:00] feat: add new Helix scroll effect
 [2026-05-09T11:56:36] perf: optimize DOM queries in scroll listener
+[2026-05-09T12:30:12] test: add unit tests for utility functions
