@@ -42,3 +42,4 @@
 [2026-05-09T21:27:48] fix: resolve scrollbar hiding issue on Windows
 [2026-05-09T22:01:24] fix: correct typo in class names
 [2026-05-09T22:35:00] chore: update build dependencies
+[2026-05-09T23:08:36] docs: update inline documentation for methods
