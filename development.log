@@ -13,3 +13,4 @@
 [2026-05-09T05:13:24] feat: add new Helix scroll effect
 [2026-05-09T05:47:00] feat: add support for touch devices
 [2026-05-09T06:20:36] fix: resolve scrollbar hiding issue on Windows
+[2026-05-09T06:54:12] fix: improve cross-browser compatibility
