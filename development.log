@@ -30,3 +30,4 @@
 [2026-05-09T14:44:36] style: adjust transform origins for 3D effects
 [2026-05-09T15:18:12] perf: optimize DOM queries in scroll listener
 [2026-05-09T15:51:48] fix: correct typo in class names
+[2026-05-09T16:25:24] style: adjust transform origins for 3D effects
