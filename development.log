@@ -39,3 +39,4 @@
 [2026-05-09T19:47:00] refactor: enhance component modularity
 [2026-05-09T20:20:36] perf: optimize CSS keyframe animations
 [2026-05-09T20:54:12] perf: improve rendering performance on mobile devices
+[2026-05-09T21:27:48] fix: resolve scrollbar hiding issue on Windows
