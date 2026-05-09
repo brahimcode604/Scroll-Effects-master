@@ -27,3 +27,4 @@
 [2026-05-09T13:03:48] test: add unit tests for utility functions
 [2026-05-09T13:37:24] fix: correct z-index stacking context on cards
 [2026-05-09T14:11:00] refactor: improve code readability and structure
+[2026-05-09T14:44:36] style: adjust transform origins for 3D effects
