@@ -83,3 +83,4 @@
 [2026-05-10T20:25:24] docs: update inline documentation for methods
 [2026-05-10T20:59:00] style: update color palette for better contrast
 [2026-05-10T21:32:36] refactor: abstract event handling logic
+[2026-05-10T22:06:12] refactor: enhance component modularity
