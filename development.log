@@ -78,3 +78,4 @@
 [2026-05-10T17:37:24] style: implement responsive design adjustments
 [2026-05-10T18:11:00] refactor: optimize CSS transitions for better performance
 [2026-05-10T18:44:36] style: update color palette for better contrast
+[2026-05-10T19:18:12] fix: resolve jitter issue on Safari browser
