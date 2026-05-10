@@ -80,3 +80,4 @@
 [2026-05-10T18:44:36] style: update color palette for better contrast
 [2026-05-10T19:18:12] fix: resolve jitter issue on Safari browser
 [2026-05-10T19:51:48] perf: improve rendering performance on mobile devices
+[2026-05-10T20:25:24] docs: update inline documentation for methods
