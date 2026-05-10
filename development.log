@@ -48,3 +48,4 @@
 [2026-05-10T00:49:24] style: update color palette for better contrast
 [2026-05-10T01:23:00] style: refine spacing, padding, and typography
 [2026-05-10T01:56:36] fix: correct typo in class names
+[2026-05-10T02:30:12] fix: prevent layout shift during scroll
