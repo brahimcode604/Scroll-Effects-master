@@ -122,3 +122,4 @@
 [2026-05-11T18:15:48] perf: improve rendering performance on mobile devices
 [2026-05-11T18:49:24] refactor: improve code readability and structure
 [2026-05-11T19:23:00] fix: resolve jitter issue on Safari browser
+[2026-05-11T19:56:36] refactor: optimize CSS transitions for better performance
