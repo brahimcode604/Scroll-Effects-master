@@ -118,3 +118,4 @@
 [2026-05-11T16:01:24] chore: clean up unused variables
 [2026-05-11T16:35:00] fix: prevent layout shift during scroll
 [2026-05-11T17:08:36] style: clean up redundant styling rules
+[2026-05-11T17:42:12] perf: implement 3D hardware acceleration
