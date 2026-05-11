@@ -116,3 +116,4 @@
 [2026-05-11T14:54:12] fix: add vendor prefixes for CSS3 properties
 [2026-05-11T15:27:48] style: implement responsive design adjustments
 [2026-05-11T16:01:24] chore: clean up unused variables
+[2026-05-11T16:35:00] fix: prevent layout shift during scroll
