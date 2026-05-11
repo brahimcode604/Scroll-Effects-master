@@ -129,3 +129,4 @@
 [2026-05-11T22:11:00] fix: resolve scrollbar hiding issue on Windows
 [2026-05-11T22:44:36] style: refine spacing, padding, and typography
 [2026-05-11T23:18:12] feat: add support for touch devices
+[2026-05-11T23:51:48] perf: improve rendering performance on mobile devices
