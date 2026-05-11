@@ -126,3 +126,4 @@
 [2026-05-11T20:30:12] fix: add fallback styles for older browsers
 [2026-05-11T21:03:48] fix: correct z-index stacking context on cards
 [2026-05-11T21:37:24] perf: implement requestAnimationFrame for smooth scrolling
+[2026-05-11T22:11:00] fix: resolve scrollbar hiding issue on Windows
