@@ -98,3 +98,4 @@
 [2026-05-11T04:49:24] fix: correct typo in class names
 [2026-05-11T05:23:00] style: implement responsive design adjustments
 [2026-05-11T05:56:36] refactor: abstract event handling logic
+[2026-05-11T06:30:12] fix: prevent layout shift during scroll
