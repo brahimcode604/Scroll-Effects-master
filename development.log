@@ -109,3 +109,4 @@
 [2026-05-11T10:59:00] chore: update build dependencies
 [2026-05-11T11:32:36] fix: correct typo in class names
 [2026-05-11T12:06:12] perf: implement requestAnimationFrame for smooth scrolling
+[2026-05-11T12:39:48] feat: add new Helix scroll effect
