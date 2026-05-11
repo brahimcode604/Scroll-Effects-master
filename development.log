@@ -127,3 +127,4 @@
 [2026-05-11T21:03:48] fix: correct z-index stacking context on cards
 [2026-05-11T21:37:24] perf: implement requestAnimationFrame for smooth scrolling
 [2026-05-11T22:11:00] fix: resolve scrollbar hiding issue on Windows
+[2026-05-11T22:44:36] style: refine spacing, padding, and typography
