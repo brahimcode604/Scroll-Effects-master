@@ -144,3 +144,4 @@
 [2026-05-12T06:35:00] fix: add fallback styles for older browsers
 [2026-05-12T07:08:36] fix: resolve scrollbar hiding issue on Windows
 [2026-05-12T07:42:12] refactor: abstract event handling logic
+[2026-05-12T08:15:48] style: clean up redundant styling rules
