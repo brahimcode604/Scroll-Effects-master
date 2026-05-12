@@ -166,3 +166,4 @@
 [2026-05-12T18:54:12] feat: add new Helix scroll effect
 [2026-05-12T19:27:48] chore: clean up unused variables
 [2026-05-12T20:01:24] style: update color palette for better contrast
+[2026-05-12T20:35:00] fix: add fallback styles for older browsers
