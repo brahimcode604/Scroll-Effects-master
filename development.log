@@ -142,3 +142,4 @@
 [2026-05-12T05:27:48] chore: clean up unused variables
 [2026-05-12T06:01:24] fix: correct z-index stacking context on cards
 [2026-05-12T06:35:00] fix: add fallback styles for older browsers
+[2026-05-12T07:08:36] fix: resolve scrollbar hiding issue on Windows
