@@ -139,3 +139,4 @@
 [2026-05-12T03:47:00] docs: update inline documentation for methods
 [2026-05-12T04:20:36] style: update color palette for better contrast
 [2026-05-12T04:54:12] fix: resolve scrollbar hiding issue on Windows
+[2026-05-12T05:27:48] chore: clean up unused variables
