@@ -211,3 +211,4 @@
 [2026-05-13T20:06:12] perf: implement 3D hardware acceleration
 [2026-05-13T20:39:48] docs: update inline documentation for methods
 [2026-05-13T21:13:24] refactor: optimize CSS transitions for better performance
+[2026-05-13T21:47:00] style: adjust transform origins for 3D effects
