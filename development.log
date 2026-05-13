@@ -213,3 +213,4 @@
 [2026-05-13T21:13:24] refactor: optimize CSS transitions for better performance
 [2026-05-13T21:47:00] style: adjust transform origins for 3D effects
 [2026-05-13T22:20:36] chore: update build dependencies
+[2026-05-13T22:54:12] chore: clean up unused variables
