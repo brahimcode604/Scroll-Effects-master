@@ -206,3 +206,4 @@
 [2026-05-13T17:18:12] chore: clean up unused variables
 [2026-05-13T17:51:48] fix: improve cross-browser compatibility
 [2026-05-13T18:25:24] style: implement responsive design adjustments
+[2026-05-13T18:59:00] style: adjust transform origins for 3D effects
