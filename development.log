@@ -254,3 +254,4 @@
 [2026-05-14T20:11:00] fix: resolve scrollbar hiding issue on Windows
 [2026-05-14T20:44:36] perf: optimize DOM queries in scroll listener
 [2026-05-14T21:18:12] fix: improve cross-browser compatibility
+[2026-05-14T21:51:48] chore: update build dependencies
