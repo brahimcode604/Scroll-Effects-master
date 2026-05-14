@@ -250,3 +250,4 @@
 [2026-05-14T17:56:36] style: implement responsive design adjustments
 [2026-05-14T18:30:12] refactor: optimize CSS transitions for better performance
 [2026-05-14T19:03:48] perf: implement 3D hardware acceleration
+[2026-05-14T19:37:24] fix: resolve scrollbar hiding issue on Windows
