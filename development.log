@@ -240,3 +240,4 @@
 [2026-05-14T12:20:36] fix: resolve jitter issue on Safari browser
 [2026-05-14T12:54:12] refactor: enhance component modularity
 [2026-05-14T13:27:48] feat: add support for touch devices
+[2026-05-14T14:01:24] docs: update inline documentation for methods
