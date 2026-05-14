@@ -230,3 +230,4 @@
 [2026-05-14T06:44:36] chore: minify CSS and JS assets
 [2026-05-14T07:18:12] fix: resolve scrollbar hiding issue on Windows
 [2026-05-14T07:51:48] fix: add vendor prefixes for CSS3 properties
+[2026-05-14T08:25:24] refactor: abstract event handling logic
