@@ -293,3 +293,4 @@
 [2026-05-15T18:01:24] style: adjust transform origins for 3D effects
 [2026-05-15T18:35:00] chore: clean up unused variables
 [2026-05-15T19:08:36] test: add unit tests for utility functions
+[2026-05-15T19:42:12] fix: resolve jitter issue on Safari browser
