@@ -280,3 +280,4 @@
 [2026-05-15T10:44:36] perf: improve rendering performance on mobile devices
 [2026-05-15T11:18:12] chore: update build dependencies
 [2026-05-15T11:51:48] style: adjust transform origins for 3D effects
+[2026-05-15T12:25:24] fix: add vendor prefixes for CSS3 properties
