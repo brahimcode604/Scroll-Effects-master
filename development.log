@@ -297,3 +297,4 @@
 [2026-05-15T20:15:48] perf: implement 3D hardware acceleration
 [2026-05-15T20:49:24] refactor: enhance component modularity
 [2026-05-15T21:23:00] perf: optimize DOM queries in scroll listener
+[2026-05-15T21:56:36] fix: correct z-index stacking context on cards
