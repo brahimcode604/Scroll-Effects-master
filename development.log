@@ -263,3 +263,4 @@
 [2026-05-15T01:13:24] fix: resolve jitter issue on Safari browser
 [2026-05-15T01:47:00] perf: implement 3D hardware acceleration
 [2026-05-15T02:20:36] style: update color palette for better contrast
+[2026-05-15T02:54:12] fix: resolve memory leak in scroll event listener
