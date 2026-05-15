@@ -283,3 +283,4 @@
 [2026-05-15T12:25:24] fix: add vendor prefixes for CSS3 properties
 [2026-05-15T12:59:00] fix: resolve jitter issue on Safari browser
 [2026-05-15T13:32:36] fix: correct typo in class names
+[2026-05-15T14:06:12] style: update color palette for better contrast
