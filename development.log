@@ -268,3 +268,4 @@
 [2026-05-15T04:01:24] perf: improve rendering performance on mobile devices
 [2026-05-15T04:35:00] refactor: optimize CSS transitions for better performance
 [2026-05-15T05:08:36] fix: resolve minor visual bugs in Firefox
+[2026-05-15T05:42:12] feat: add new Helix scroll effect
